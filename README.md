@@ -35,13 +35,12 @@ Challenge 3
 
 Challenge 4
 
-
-
+<img width="926" height="368" alt="Screenshot 2026-11-23 115043" src="https://github.com/user-attachments/assets/ceccab10-998e-433e-8f17-124d3204f748" />
 
 
 Bonus Challenge 
 
-
+<img width="1340" height="727" alt="Screenshot 2026-11-29 214840" src="https://github.com/user-attachments/assets/afe578be-fe88-40f5-92e6-40b50dffe400" />
 
 
 
